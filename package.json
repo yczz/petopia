@@ -1,0 +1,13 @@
+{
+  "name": "pet-paradise-game",
+  "version": "1.0.0",
+  "description": "一个可爱的宠物养成网页游戏",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "serve": "npx serve . -l 8000"
+  },
+  "keywords": ["game", "pet", "养成", "宠物"],
+  "author": "",
+  "license": "MIT"
+}
